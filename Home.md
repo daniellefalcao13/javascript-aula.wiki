@@ -359,7 +359,7 @@ do{
 ```
 
 
-## 22 onMouseOver & onLoad
+## 22 onMouseOver & onLoad  & onUnload
 
 ```
 <form>
@@ -367,4 +367,15 @@ do{
 </form>
 ```
 
+```
+<body onload="alert('Mostra o alerta');">
+dsadçlasçdl~sal~l
+</body>
+```
 
+
+```
+<body onUnload="alert('Mostra o alerta');">
+sakdlaldasldsa
+</body>
+```

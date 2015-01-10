@@ -347,3 +347,24 @@ do{
     x++;
 }while(x<100);
 ```
+
+
+
+## 21 Event Handlers
+
+```
+<form>
+<input type="text" onClick="alert('Mostra o alerta');" />
+</form>
+```
+
+
+## 22 onMouseOver & onLoad
+
+```
+<form>
+<input type="text" onMouseOver="alert('Mostra o alerta');" />
+</form>
+```
+
+

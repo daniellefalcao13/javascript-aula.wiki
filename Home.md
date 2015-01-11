@@ -480,7 +480,29 @@ mario = {name:"mario",age:31};
    document.write(danielle.name);
 </body>
 ```
+```
+<body>
 
+<p>Creating and using an object method.</p>
+
+<p>An object method is a function definition, stored as a property value.</p>
+
+<p id="demo"></p>
+
+<script>
+var person = {
+    firstName: "John",
+    lastName : "Doe",
+    id       : 5566,
+    fullName : function(c) {
+       return this.firstName + " " + this.lastName;
+    }
+};
+
+document.getElementById("demo").innerHTML = person.fullName();
+</script>
+</body>
+```
 
 ## 26 Adding Methods to Our Objects
 

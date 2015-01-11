@@ -22,6 +22,17 @@ document.write(nome);
 
 ```
 
+```
+<p id="demo">
+</p>
+<script>
+carName = "Volvo";
+document.getElementById("demo").innerHTML= carName;
+</script>
+
+```
+
+
 
 ## 3 Different Types of Variables
 
@@ -42,6 +53,28 @@ document.write ("Meu carro favorito é" +nomevariavel);
 ```
 
 
+```
+var length = 16;                               // Number
+var lastName = "Johnson";                      // String
+var cars = ["Saab", "Volvo", "BMW"];           // Array
+var x = {firstName:"John", lastName:"Doe"};    // Object
+var person;                  // The value is undefined, the typeof is undefined
+var car = "";                // The value is "", the typeof is string
+
+```
+
+
+```
+var txt = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+var sln = txt.length;
+
+```
+
+```
+var x = 'It\'s alright';
+var y = "We are the so-called \"Vikings\" from the north."
+```
+
 ## 5 Functions
 
 ```
@@ -60,6 +93,17 @@ function myMovie(){
 <input type="text" value="tel" onclick="myMovie()"/>
 ```
 
+```
+<p id="demo"></p>
+
+<script>
+function myFunction(a, b) {
+    return a * b;
+}
+document.getElementById("demo").innerHTML = myFunction(4, 3);
+</script>
+```
+
 
 ## 6 Using Parameters with Functions
 ```
@@ -72,6 +116,16 @@ myMovie("Carlota Joaquina");
 
 ```
 
+```
+<p id="demo"></p>
+
+<script>
+function toCelsius(f) {
+    return (5/9) * (f-32);
+}
+document.getElementById("demo").innerHTML = toCelsius(32);
+</script>
+```
 
 ## 7 Functions with Multiple Parameters
 ```
@@ -374,8 +428,79 @@ dsadçlasçdl~sal~l
 ```
 
 
+
 ```
 <body onUnload="alert('Mostra o alerta');">
 sakdlaldasldsa
+</body>
+```
+
+
+
+## 23 Objects
+
+```
+
+var teste = "jhjdhfkhkjdshjkshfkjhk";
+document.write(teste.length);
+
+```
+
+
+## 24 Creating Our Own Objects
+
+```
+<head>
+function person(name,age){
+    this.name = name;
+    this.age  = age;
+}
+
+var danielle = new person("danielle", "23");
+var mario = new person("mario", "23");
+
+</head>
+
+<body>
+   document.write(danielle.name);
+</body>
+
+```
+
+
+## 25 Object Initializers
+```
+<head>
+ 
+danielle = {name:"danielle",age:31};
+mario = {name:"mario",age:31};
+</head>
+
+<body>
+   document.write(danielle.name);
+</body>
+```
+
+
+## 26 Adding Methods to Our Objects
+
+```
+<head>
+function person(name,age){
+    this.name = name;
+    this.age  = age;
+    this.ageperson = personagetotal;
+}
+function personagetotal(){
+    var idade = 65 - this.age;
+    return idade;
+}
+var danielle = new person("danielle", "23");
+var mario = new person("mario", "43");
+
+</head>
+
+<body>
+   document.write(danielle.personagetotal());
 </body>
 ```

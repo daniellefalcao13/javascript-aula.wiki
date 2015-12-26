@@ -176,6 +176,40 @@ function multiply(a, b) {
 multiply(5); // 5
 
 ```
+
+## Objetos
+```
+function Pessoa(nome, idade, sexo) {
+  this.nome = nome;
+  this.idade = idade;
+  this.sexo = sexo;
+}
+var rand = new Pessoa("Rand McKinnon", 33, "M");
+var ken = new Pessoa("Ken Jones", 39, "M");
+```
+
+## Using this for object references
+
+```
+function validate(obj, lowval, hival) {
+  if ((obj.value < lowval) || (obj.value > hival))
+    alert("Invalid Value!");
+}
+<input type="text" name="age" size="3"
+  onChange="validate(this, 18, 99)">
+
+```
+
+
+## Object.keys()
+```
+```
+```
+```
+```
+```
+```
+
 ## 8 The return Statement
 
 ```
@@ -563,3 +597,23 @@ var mario = new person("mario", "43");
    document.write(danielle.personagetotal());
 </body>
 ```
+
+
+
+## 26 Numbers 
+```
+
+function JSClock() {
+  var time = new Date();
+  var hour = time.getHours();
+  var minute = time.getMinutes();
+  var second = time.getSeconds();
+  var temp = "" + ((hour > 12) ? hour - 12 : hour);
+  if (hour == 0)
+    temp = "12";
+  temp += ((minute < 10) ? ":0" : ":") + minute;
+  temp += ((second < 10) ? ":0" : ":") + second;
+  temp += (hour >= 12) ? " P.M." : " A.M.";
+  return temp;
+}
+

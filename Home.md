@@ -137,8 +137,45 @@ myNome("carlos","alberto");
 myNome("julia","falcao");
 
 ```
+## 7 Functions 
+
+```
+function myFunc(theObject) {
+  theObject.make = "Toyota";
+}
+
+var mycar = {make: "Honda", model: "Accord", year: 1998};
+var x, y;
+
+x = mycar.make; // x gets the value "Honda"
+
+myFunc(mycar);
+y = mycar.make; // y gets the value "Toyota"
+                // (the make property was changed by the function)
+
+```
+
+## 7 Function expressions
+
+```
+var square = function(number) { return number * number };
+var x = square(4) // x gets the value 16
+```
 
 
+
+## 7 Function parameters
+
+```
+function multiply(a, b) {
+  b = typeof b !== 'undefined' ?  b : 1;
+
+  return a*b;
+}
+
+multiply(5); // 5
+
+```
 ## 8 The return Statement
 
 ```
